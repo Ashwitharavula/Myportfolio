@@ -1,8 +1,152 @@
 <!DOCTYPE html>
 <html>
-<head><title>My Portfolio</title></head>
+<head>
+  <title>College Fest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<h1>Hello! I'm a budding software engineer.</h1>
-<p>This is my first web page using Git.</p>
+  <h1>Annual College Fest 2025</h1>
+
+  <h2>Event Schedule</h2>
+  <table class="schedule">
+    <tr>
+      <th>Event</th>
+      <th>Date</th>
+      <th>Time</th>
+    </tr>
+    <tr>
+      <td>Coding Contest</td>
+      <td>20th Aug</td>
+      <td>10:00 AM</td>
+    </tr>
+    <tr>
+      <td>Cultural Night</td>
+      <td>21st Aug</td>
+      <td>7:00 PM</td>
+    </tr>
+    <tr>
+      <td>Sports Meet</td>
+      <td>22nd Aug</td>
+      <td>9:00 AM</td>
+    </tr>
+  </table>
+
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <figure>
+      <img src="images/cultural-night.jpg" alt="Cultural Night">
+      <figcaption>Cultural Night Performance</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/coding-contest.jpg" alt="Coding Contest">
+      <figcaption>Coding Contest Participants</figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/sports.jpg" alt="Sports Meet">
+      <figcaption>Sports Meet Highlights</figcaption>
+    </figure>
+  </div>
 </body>
-</html>
+</html> /* === Color Palette ===
+Blue: #1E3A8A
+Maroon: #8B1C23
+Gold: #FACC15
+======================== */
+
+/* General Page Styling */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 20px;
+  background: #fdfdfd;
+  color: #333;
+  text-align: center;
+}
+
+h1 {
+  color: #1E3A8A;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px #FACC15;
+}
+
+h2 {
+  color: #8B1C23;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #FACC15;
+  display: inline-block;
+  padding-bottom: 5px;
+  font-size: 1.8rem;
+}
+
+/* Table Styling */
+.schedule {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 75%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.schedule th, .schedule td {
+  padding: 14px;
+  border: 1px solid #ddd;
+}
+
+.schedule th {
+  background: #1E3A8A;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.schedule tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.schedule tr:hover {
+  background: #FACC15;
+  color: #1E3A8A;
+  font-weight: bold;
+}
+
+/* Gallery Styling */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.gallery figure {
+  background: #fff;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 2px solid #8B1C23;
+}
+
+.gallery figure:hover {
+  transform: scale(1.07);
+  box-shadow: 0 6px 15px rgba(250, 204, 21, 0.6);
+  border-color: #FACC15;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.gallery figcaption {
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #1E3A8A;
+}
